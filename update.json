@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.0.25",
-  "url": "https://aka.doubaocdn.com/s/AXlMGNQDVM",
+  "versionCode": 27,
+  "versionName": "0.0.26",
+  "url": "https://aka.doubaocdn.com/s/QZGmU25pav",
   "size": 35169451,
-  "notes": "检查更新提速：多个更新源同时请求，取最快的一个\n下载更新改为 App 内进度提示，有进度条和速度，可取消，不再弹系统通知",
+  "notes": "帮助与反馈里新增联系邮箱 lf66662024@163.com，可一键复制\n复制反馈内容时会自动带上邮箱",
   "publishedAt": "2026-12-21"
 }
