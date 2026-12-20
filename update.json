@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.0.24",
-  "url": "https://aka.doubaocdn.com/s/02rlTzD4uJ",
+  "versionCode": 26,
+  "versionName": "0.0.25",
+  "url": "https://aka.doubaocdn.com/s/AXlMGNQDVM",
   "size": 35169451,
-  "notes": "新增「学习通作业」：一次登录学习通，自动读取课程作业和截止时间\n首页会提醒待做作业，过期登录自动重登\n入口：首页快捷入口「学习通」或学习通作业卡片",
+  "notes": "检查更新提速：多个更新源同时请求，取最快的一个\n下载更新改为 App 内进度提示，有进度条和速度，可取消，不再弹系统通知",
   "publishedAt": "2026-12-21"
 }
