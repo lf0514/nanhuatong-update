@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.0.31",
-  "url": "https://aka.doubaocdn.com/s/6PzAsGYjVA",
+  "versionCode": 33,
+  "versionName": "0.0.32",
+  "url": "https://aka.doubaocdn.com/s/clNxKQcgtW",
   "size": 35169451,
-  "notes": "新增首次启动新手引导（6 步：欢迎、隐私、课表、校园日常、权限、使用须知）\n「我的」页新增「新手引导」入口，随时可以再看\n引导打开时按返回键先关引导，不会退出 App",
+  "notes": "取件页三个身份码入口统一只留一个「立即打开」按钮：拼多多、菜鸟跳对应 App，京东仍在 App 内亮码",
   "publishedAt": "2026-12-21"
 }
