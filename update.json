@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.0.26",
-  "url": "https://aka.doubaocdn.com/s/QZGmU25pav",
+  "versionCode": 28,
+  "versionName": "0.0.27",
+  "url": "https://aka.doubaocdn.com/s/jnKazFHWMz",
   "size": 35169451,
-  "notes": "帮助与反馈里新增联系邮箱 lf66662024@163.com，可一键复制\n复制反馈内容时会自动带上邮箱",
+  "notes": "帮助与反馈里新增联系邮箱 lf66662024@163.com，可一键复制\n复制反馈内容时会自动带上邮箱\n更新源换成实时镜像，避免缓存导致检查慢或看不到新版",
   "publishedAt": "2026-12-21"
 }
