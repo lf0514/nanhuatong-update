@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "0.0.34",
-  "url": "https://aka.doubaocdn.com/s/OQJfAkLphG",
+  "versionCode": 36,
+  "versionName": "0.0.35",
+  "url": "https://aka.doubaocdn.com/s/6R22wDrIbv",
   "size": 35185835,
-  "sha256": "fca88df867dfd1c30876ecc222982d84499de90e0c7c7f5dc033fb54211d3b17",
-  "notes": "新增：备份全部数据到 JSON、选文件恢复备份、导出课表 .ics；更新安装包增加大小、SHA-256、包名、版本号和签名校验；教务自动重登加互斥锁，连续失败 2 次自动停 10 分钟防触发风控",
-  "publishedAt": "2026-12-21"
+  "sha256": "400e9f0c2c77377e52a491bd543e090a50e824295f558f23479bec4e0602e016",
+  "notes": "修复：教务周次识别异常时会把开学日期误推成当天、课表变成第 1 周，现在以教务校历为准，异常第 1 周不再保存，旧数据会自动恢复；取件页京东身份码改为点「立即打开」直接跳京东 App（没装时用浏览器打开）",
+  "publishedAt": "2026-12-22"
 }
