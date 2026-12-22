@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "0.0.35",
-  "url": "https://aka.doubaocdn.com/s/6R22wDrIbv",
-  "size": 35185835,
-  "sha256": "400e9f0c2c77377e52a491bd543e090a50e824295f558f23479bec4e0602e016",
-  "notes": "修复：教务周次识别异常时会把开学日期误推成当天、课表变成第 1 周，现在以教务校历为准，异常第 1 周不再保存，旧数据会自动恢复；取件页京东身份码改为点「立即打开」直接跳京东 App（没装时用浏览器打开）",
+  "versionCode": 37,
+  "versionName": "0.0.36",
+  "url": "https://aka.doubaocdn.com/s/Qd0LW4Rapv",
+  "size": 35186052,
+  "sha256": "82394cfceb94dcda133f8b61ef0a61f23dfe28716219dc0662bc5b9149eba6aa",
+  "notes": "参考 UniCampus 优化：新增教务成绩查询（成绩列表、学分、加权绩点）；新增桌面课表小组件（显示当前周次和下一节课）；「慧生活798」名字改对并改为按包名直接启动 App，装了社慧通 App 时也能一键进；其他小问题修复",
   "publishedAt": "2026-12-22"
 }
