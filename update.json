@@ -1,9 +1,9 @@
 {
-  "versionCode": 101,
-  "versionName": "0.0.38",
-  "url": "https://aka.doubaocdn.com/s/Lpz2WmGwNo",
-  "size": 35202436,
-  "sha256": "27b0a22698b8a58f5f7520409d8d50b61e66dc6be85008418b7ae83a76965562",
-  "notes": "照抄 UniCampus 的底层做法改的三处：①登录走 Logon.do + sess 插码（scode/sxh→encoded），失败再回退旧入口，302 后补一次跳转；教务主域名连不上或 5xx 自动切备用 IP 并记住。②空教室改走教务真实接口 kbxx_classroom + kbxx_classroom_ifr，按 zc1/skxq1/kbjcmsid 精确查询，矩阵直接转成教室×节次表，查不到才退回老的猜页面通道。③考试先打开查询页照抄它自己给的 xnxqid 和 xqlb 再提交，不再拿本地推算的学期硬撞。",
+  "versionCode": 150,
+  "versionName": "0.5.0",
+  "url": "https://aka.doubaocdn.com/s/T6FaODfUVp",
+  "size": 35186052,
+  "sha256": "0bcac70c01b0ffd0318246db5ee4ad939ec02f210bc52669d89d08f1cd940dbe",
+  "notes": "①「我的」页名字改成从教务读的真实姓名，读不到就显示「点这里读姓名」，点一下现读。②反馈区去掉了输入框，只留「复制反馈内容」（会自动带上版本、学号、周次）和邮箱。③重画了桌面图标，去掉原来压在「南」字上那道弧线留下的小白点，改成 512 的干净版，桌面放大也不糊。④版本号统一升到 0.5.0（versionCode 150）。",
   "publishedAt": "2026-12-23"
 }
