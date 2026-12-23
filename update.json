@@ -1,9 +1,9 @@
 {
-  "versionCode": 100,
-  "versionName": "0.0.37",
-  "url": "https://aka.doubaocdn.com/s/Ro48xMtnnZ",
-  "size": 35186052,
-  "sha256": "5199bf6d5a09ff6c1ab6fc0157f7b4f33cfb9b7140200d1371928def72e9f9ab",
-  "notes": "把 versionCode 提到 100，解决手机上其他用户/应用分身里已装更高版本号导致提示“软件包无效”的问题；功能同 0.0.36：教务成绩查询、桌面课表小组件、慧生活798/社慧通入口优化",
-  "publishedAt": "2026-12-22"
+  "versionCode": 101,
+  "versionName": "0.0.38",
+  "url": "https://aka.doubaocdn.com/s/Lpz2WmGwNo",
+  "size": 35202436,
+  "sha256": "27b0a22698b8a58f5f7520409d8d50b61e66dc6be85008418b7ae83a76965562",
+  "notes": "照抄 UniCampus 的底层做法改的三处：①登录走 Logon.do + sess 插码（scode/sxh→encoded），失败再回退旧入口，302 后补一次跳转；教务主域名连不上或 5xx 自动切备用 IP 并记住。②空教室改走教务真实接口 kbxx_classroom + kbxx_classroom_ifr，按 zc1/skxq1/kbjcmsid 精确查询，矩阵直接转成教室×节次表，查不到才退回老的猜页面通道。③考试先打开查询页照抄它自己给的 xnxqid 和 xqlb 再提交，不再拿本地推算的学期硬撞。",
+  "publishedAt": "2026-12-23"
 }
