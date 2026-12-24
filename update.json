@@ -1,9 +1,9 @@
 {
-  "versionCode": 161,
-  "versionName": "0.6.1",
-  "url": "https://aka.doubaocdn.com/s/JSdjky2UrN",
+  "versionCode": 162,
+  "versionName": "0.6.2",
+  "url": "https://aka.doubaocdn.com/s/CLPRC9UqSd",
   "size": 35202436,
-  "sha256": "e240f04f3115fffd0915260242855f2e160f07d6a60c049a864a1a89aa428ff9",
-  "notes": "空教室查询照 UniCampus 的「教室查询」整套对齐：①参数改教务真实形态（周次、星期都给起止 zc1/zc2、skxq1/skxq2），补上教学楼 jzwid 和院系 skyx，节的起止为空就不提交。②修了个关键 bug：之前把选的节次错当成「时间模式 kbjcmsid」提交，教务按错的模式查；现在 kbjcmsid 一律用教务页面自己的默认值。③教室表解析重写：表头 colspan 会按跨度展开对齐（一个教室横跳两列也能对上），占用统一认 div.kbcontent1，节次码直接用教务的 0102/0304。④查不到时不再只报一句失败，会把「GET 选项页 HTTP 码/字节数/标题 → 选到了哪个学期、时间模式、校区、教学楼 → POST 的参数和返回」整段拼进诊断，能直接复制发邮箱。",
-  "publishedAt": "2026-12-23"
+  "sha256": "6bc46e5c65a45aff1bfa739b9eea2244fd3ad6302ebfd7502675f8685a10f8b7",
+  "notes": "首页最上面加了一条「饮水接水」，点一下直接拉起慧生活798，接完水返回就回到南华通，不用再回桌面找图标。按 3.1.12 的安装包确认了它真包名是 com.cloudora.android，所以现在先拿这个精确包名启动，命中不了再退回搜「慧生活798」。接水本身要扫码：调了它的 34 条内部路由和三个对外开放入口，确实没有带设备码直接启动的，扫码这一步只能在 798 里完成。",
+  "publishedAt": "2026-12-24"
 }
