@@ -1,9 +1,9 @@
 {
-  "versionCode": 180,
-  "versionName": "0.6.20",
-  "url": "https://aka.doubaocdn.com/s/qFq86tkWre",
+  "versionCode": 181,
+  "versionName": "0.6.21",
+  "url": "https://aka.doubaocdn.com/s/rZBOxGpoVU",
   "size": 35218820,
-  "sha256": "a24d6edbd3c2a79ca81c9d058a89369987454af3fb0bd3b6d2e8608a7b74fe70",
-  "notes": "把「账号里的待取」卡里那两个身份码按钮去掉了。身份码在取件页顶部那张「取快递出示身份码」里已经有了，两处重复，而且三个按钮挤一行还被截断。现在这张卡只留一个「刷新取件码」。",
+  "sha256": "7d8d4680e498ea509fe479ee3b364dce307f8c48ac6672e4171a26d083c2216c",
+  "notes": "换了个更根本的接口：菜鸟「我的包裹」列表（queryPdsPackageDataList）。这是账号维度的，在途和在驿站的件都在里面，取件码藏在 packageStation.authCode。之前调的那两个是驿站维度的，你账号下返回空。只列「没签收、并且到站或有码」的件，还在半路的不刷上来占地方。拿不到就自动回退到校园驿站那个接口。",
   "publishedAt": "2026-12-25"
 }
