@@ -1,9 +1,9 @@
 {
-  "versionCode": 177,
-  "versionName": "0.6.17",
-  "url": "https://aka.doubaocdn.com/s/S0XnXwmZZL",
+  "versionCode": 179,
+  "versionName": "0.6.19",
+  "url": "https://aka.doubaocdn.com/s/cGbNtVFZfv",
   "size": 35218820,
-  "sha256": "69a0bebd2c27b2fbb7b2985e909e977d4695f18d445c8f0ac2f9799c04b0d290",
-  "notes": "修「淘宝登上了但拉不到取件码」。三个原因一起改：一，光在登录页登完，cna、sgcookie 这些 cookie 根本没种下来，mtop 就当没登录，现在登完先补访一次主站再抓；二，旧代码硬卡 status==3 才算待取，这个值会变，一变整页就空，现在只排除已签收的；三，返回结构层级换过版本，改成递归找列表，不再写死两层。取件页还多了个「抓不到取件码？看诊断」，点开能看到 cookie 有哪些键名、接口原话是什么（不显示值），复制发我就行。",
+  "sha256": "b17823d655acd96f4d43cc422bdeafc7e6a0a10036947e5770ee2aa2f4ec24ae",
+  "notes": "两件事。一，淘宝取件码换成了校园驿站走的那个接口（plus.queryMultiStaPackages4Xy，带动态 traceId），并加了递归解析，字段名和层级怎么变都能撒到码；你之前诊断里 allPkgSize=0 就是因为调的是通用接口，不是校园那条。二，修拼多多登录页报「网页无法打开」：它自己往 pinduoduo:// 跳，WebView 不认这个 scheme 就贴一页错误，现在拦掉了，UA 也不再加自定义后缀。",
   "publishedAt": "2026-12-25"
 }
