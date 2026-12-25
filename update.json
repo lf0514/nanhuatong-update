@@ -1,9 +1,9 @@
 {
-  "versionCode": 181,
-  "versionName": "0.6.21",
-  "url": "https://aka.doubaocdn.com/s/rZBOxGpoVU",
+  "versionCode": 182,
+  "versionName": "0.6.22",
+  "url": "https://aka.doubaocdn.com/s/UQfRdOc7xm",
   "size": 35218820,
-  "sha256": "7d8d4680e498ea509fe479ee3b364dce307f8c48ac6672e4171a26d083c2216c",
-  "notes": "换了个更根本的接口：菜鸟「我的包裹」列表（queryPdsPackageDataList）。这是账号维度的，在途和在驿站的件都在里面，取件码藏在 packageStation.authCode。之前调的那两个是驿站维度的，你账号下返回空。只列「没签收、并且到站或有码」的件，还在半路的不刷上来占地方。拿不到就自动回退到校园驿站那个接口。",
+  "sha256": "25a3cddab1a924d38c2e54e798564fd226fdc7dddec1635411d16333dbd0304d",
+  "notes": "隐私政策重写。原来那版还写着「没有账号体系、网络只连三个域名」，但取件页已经能登淘宝和拼多多、会调它们的接口，文案跟实际对不上了。这版把第三方账号单独开了一节：密码在官方页面里填、我经手不到，只把登录凭据存本机，只做低频只读的查件，不后台轮询，撞风控就停手，点退出即删。网络去向也补全到五个域名。关于页的能做什么、不是什么、数据来源一起对齐。",
   "publishedAt": "2026-12-25"
 }
