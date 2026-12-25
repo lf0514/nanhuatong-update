@@ -1,9 +1,9 @@
 {
-  "versionCode": 169,
-  "versionName": "0.6.9",
-  "url": "https://aka.doubaocdn.com/s/ISbWLaQ92N",
+  "versionCode": 170,
+  "versionName": "0.6.10",
+  "url": "https://aka.doubaocdn.com/s/TV4q2a0N6q",
   "size": 35202436,
-  "sha256": "92fff6ab6eb099559081604f19e5feec58ac0fd15cbce2c162567de27bc93fe2",
-  "notes": "考试只能查到一条的原因找到了。我把 USCCampus 的安装包解开看过，它用的接口跟我一模一样（xsksap_query / xsksap_list / xsstk_list.do），差别在于：教务的「考试类别」是个下拉（期末考试、补考、重修…），我旧代码只拿当前选中的那一类去查，别的类别根本就没问。现在改成把这个下拉里的每一类都查一遍，再和统一考试表 xsstk_list.do 合并去重，最后拼成一张表。诊断里现在会逐条打印「POST xsksap_list[期末考 / 2] → 200, 3KB, 行=0」，哪个类别有几条一目了然。順便把发请求的间隔拉到 320ms。",
+  "sha256": "1abdbaa5c27328acaf22c32249381b10008b5b4d8fb1d91de1495d4a36c31a39",
+  "notes": "读不到姓名这事修了。之前只找了「顶栏 div」「表格里姓名列」「欢迎您 XXX」这三种，而强智的学籍卡片大多数是只读表单，姓名其实躺在 input 的 value 里（id/name = xm），所以三个页面都是 200、字节数也正常，就是认不出来。现在把 input value 、JS 赋值（Top1_divLoginName.innerHTML='xxx'）、带空格的「姓 名」、以及单元格里的 &nbsp; 全纳进来了，六种页面结构都覆盖。还是认不出来的话，弹窗里会多一行「姓名线索」，把「姓名」两个字附近的原文带出来，复制发我就行。",
   "publishedAt": "2026-12-25"
 }
