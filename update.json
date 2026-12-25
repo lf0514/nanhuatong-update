@@ -1,9 +1,9 @@
 {
-  "versionCode": 168,
-  "versionName": "0.6.8",
-  "url": "https://aka.doubaocdn.com/s/C3SXOtEtA1",
+  "versionCode": 169,
+  "versionName": "0.6.9",
+  "url": "https://aka.doubaocdn.com/s/ISbWLaQ92N",
   "size": 35202436,
-  "sha256": "cf43223ab68c99f04ac1bae219631362d4f9c494f1a52a99648b3c2a1397c648",
-  "notes": "两件事。一、节次：教务的 kbtable 一次返回整周矩阵（7 天 × 每天 6 大节 = 42 列），旧代码把这 42 列全塞进了「节次」下拉，看着像有 42 个节次。现在只取一天的量，下拉是「全天 + 第1-2节…第11-12节」7 项，值也换成教务真正认的小节码（0102/0304…），之前拿列号当参数传过去是废的。老版本存在手机里的 42 项会被自动丢掉重新学。二、考试：强智「我的考试」外层表格常年是空的（里面写着未查询到数据），真实排考在同一页的 iframe xsstk_list.do 里，旧代码见到表格就直接返回，前端解析出 0 条，所以一直显示没排考。现在外层空就去取 iframe，前端也能认没有 dataList 的表。",
+  "sha256": "92fff6ab6eb099559081604f19e5feec58ac0fd15cbce2c162567de27bc93fe2",
+  "notes": "考试只能查到一条的原因找到了。我把 USCCampus 的安装包解开看过，它用的接口跟我一模一样（xsksap_query / xsksap_list / xsstk_list.do），差别在于：教务的「考试类别」是个下拉（期末考试、补考、重修…），我旧代码只拿当前选中的那一类去查，别的类别根本就没问。现在改成把这个下拉里的每一类都查一遍，再和统一考试表 xsstk_list.do 合并去重，最后拼成一张表。诊断里现在会逐条打印「POST xsksap_list[期末考 / 2] → 200, 3KB, 行=0」，哪个类别有几条一目了然。順便把发请求的间隔拉到 320ms。",
   "publishedAt": "2026-12-25"
 }
