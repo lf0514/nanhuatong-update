@@ -1,9 +1,9 @@
 {
-  "versionCode": 174,
-  "versionName": "0.6.14",
-  "url": "https://aka.doubaocdn.com/s/0tzqdU7Fg5",
+  "versionCode": 175,
+  "versionName": "0.6.15",
+  "url": "https://aka.doubaocdn.com/s/z7XFg2Rrie",
   "size": 35202436,
-  "sha256": "e14d0d4b3930fd3947b7a1ccb1e6ad14bf7b6a290139e8d1fa3c1ecba1315650",
-  "notes": "修好了点输入框不弹输入法。根因是弹层入场动画带了 animation-fill-mode:both，播完弹层一直挂着一个 transform 合成层，安卓 WebView 在这种层上点输入框只出光标、系统不给键盘，所以学号密码验证码一个字都输不进去，自然登不上。现在动画一结束就把这层撤掉，遮罩层那层 backdrop-filter 也去掉了（它会让下层点击命中偏移），另外 WebView 触摸时先把焦点抢回来、点到输入框补一次主动聚焦。登录、加课、改课这些弹层都适用。",
+  "sha256": "ccf2ae1bb64fc3f978de94291f1737d20194dcd4f0dac6f0b97da50303431a11",
+  "notes": "装上之后它会自己看有没有新版本，一天最多看一次，有新版本才会弹窗提示，没更新和网络不通都不会打扰你。所以那张下载二维码以后不用再换，同学扫一次装上，后面的版本自己会跟上。顺便把「我的」页的操作说明、隐私政策、帮助反馈都重写了一遍，加了退出登录按钮。",
   "publishedAt": "2026-12-25"
 }
