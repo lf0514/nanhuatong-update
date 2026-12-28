@@ -1,9 +1,9 @@
 {
-  "versionCode": 197,
-  "versionName": "0.6.37",
-  "url": "https://aka.doubaocdn.com/s/paUdsJuS6B",
-  "size": 23839968,
-  "sha256": "a0eb9f8dd8baf78f8fea8f83faff08a75074f139565011ca733b6228a153c343",
-  "notes": "下载慢的问题查到了：CDN 对一条连接单独限速，以前是一条连接从头下到尾，单条就卡在 2MB/s。现在改成 4 条连接同时分段下，下完自动拼起来再校验一遍；万一分段没成功会自动退回原来的下法，不会下坏。包大小和功能都没变。",
+  "versionCode": 198,
+  "versionName": "0.6.38",
+  "url": "https://aka.doubaocdn.com/s/YEDmmUQDVk",
+  "size": 23840036,
+  "sha256": "1a02fe874ce34d7f2e39fe180b27c027b4e28353afc9086f96fb89027e437a18",
+  "notes": "教材征订不再套教务网页了：跟查空教室一样，借登录态把教务那张教材表取回来，在 App 里直接列出书名、ISBN、出版社、作者、单价和征订状态，还能刷新。只读展示，不替你点征订；万一教务那边格式对不上会提示，并留了「去教务里看」兜底。",
   "publishedAt": "2026-12-28"
 }
