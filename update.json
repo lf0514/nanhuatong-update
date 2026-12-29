@@ -1,9 +1,9 @@
 {
-  "versionCode": 200,
-  "versionName": "0.6.40",
-  "url": "https://aka.doubaocdn.com/s/rgnnZbIxPM",
-  "size": 23840036,
-  "sha256": "62ef3147ba74739cad87f307a5d392d5164469a37ddad4faedaba7de01e6abec",
-  "notes": "接着修教材征订：南华教务是强智 S5.7，上次试的那批新接口路径它没有（全 404）。这次改成从教务左侧菜单里自动找「教材」入口（兼容 onclick 参数、相对地址、脚本渲染的菜单，等页面加载久一点再扫），进教材页后自动按页面里的学年学期下拉框选下学期重查，再把表格解析出来在 App 里原生列出；接口走不通会自动换这条路，失败时诊断信息里会带上菜单内容。",
+  "versionCode": 201,
+  "versionName": "0.6.41",
+  "url": "https://aka.doubaocdn.com/s/stX4AmmPEM",
+  "size": 23856420,
+  "sha256": "3464256fd08b2c4d9b7c3f4005ef0909541a1593cf401a75c2721e5d682d2a8d",
+  "notes": "教材征订改用南华教务定制接口（nxsjcByNhdx/xsjcqr）直接拿「学生教材确认」下学期表格，并用教材账目数据补上作者、版次、定价，App 里原生列表显示；查不到或还没开放时提示清楚，不再刷一堆无效路径。",
   "publishedAt": "2026-12-29"
 }
